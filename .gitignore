@@ -1,0 +1,15 @@
+# Local configuration and site data
+.env
+.env.*
+wp-config*.php
+wp-content/
+uploads/
+*.sql
+*.sql.*
+*.log
+*.bak
+*.tar
+*.tar.gz
+*.zip
+meta.json
+.DS_Store
